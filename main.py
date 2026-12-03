@@ -1,5 +1,4 @@
 import test
-import quiz
 
 
 def print_menu():
@@ -9,11 +8,9 @@ def print_menu():
 Menu options
 
 1. Run Test Module
-2. Quiz Game
-3. Exit
+2. Exit
 ============================
 ''')
-
 
 print("Hello! Welcome to Chinazes Tools!")
 
@@ -21,12 +18,10 @@ while 1:
     print_menu()
     user_choice = input("Select a menu option number: ")
     print()
-
+    
     if user_choice == '1':
         test.run()
     elif user_choice == '2':
-        quiz.run()
-    elif user_choice == '3':
         print("Bye!")
         break
     else:
