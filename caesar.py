@@ -1,5 +1,5 @@
 RU = "абвгдеёжзийклмнопрстуфхцчшщъыьэюя"
-EN = "abcdefghijklmnopqrtsuvwxyz"
+EN = "abcdefghijklmnopqrstuvwxyz"
 DIGITS = "0123456789"
 def encrypt(text, n):
     table = {}
