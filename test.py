@@ -1,2 +1,0 @@
-import bik
-bik.play()
