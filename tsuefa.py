@@ -1,7 +1,6 @@
-# Камень-ножницы-бумага
 import random
 
-def parse(command): # человеческая команда в номер выбора
+def parse(command):
     if command == "к":
         return 1
     elif command == "н":
@@ -12,13 +11,8 @@ def parse(command): # человеческая команда в номер вы
         return 4
     else:
         return 0
-        
-# 1 - камень, 2 - ножницы, 3 - бумага
-# камень > ножницы > бумага > камень
-# 1-2 / 2-3 / 3-1
-# 2-1 / 3-2 / 1-3
 
-def battle(a, b): # расчет исхода битвы
+def battle(a, b):
     if a == b:
         return 0
     elif (a == 1 and b == 2) or (a == 2 and b == 3) or (a == 3 and b == 1):
@@ -26,7 +20,7 @@ def battle(a, b): # расчет исхода битвы
     elif (a == 2 and b == 1) or (a == 3 and b == 2) or (a == 1 and b == 3):
         return 2
 
-def tsuefa(): # главный цикл
+def run():
     while True:
         user_input = parse(input("Введите свой выбор ([к]амень, [н]ожницы, [б]умага, [в]ыход): "))
         if user_input == 0:
@@ -43,6 +37,3 @@ def tsuefa(): # главный цикл
                     print("Вы победили!")
                 elif win == 2:
                     print("Вы проиграли...")
-
-# tsuefa()
-# ^^^^^^^^ раскомментировать для дебага
