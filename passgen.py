@@ -1,35 +1,3 @@
-import secrets
-import string
-
-<<<<<<< HEAD
-def gen(length):
-    dig = input("Использовать цифры? (д/н): ") == 'д'
-    spec = input("Использовать спецсимволы? (д/н): ") == 'д'
-    up = input("Использовать заглавные буквы? (д/н): ") == 'д'
-    chars = string.ascii_lowercase
-    password = ""
-    
-    if dig:
-        chars += string.digits
-    if spec:
-        chars += "!@#$%^&*()_+-={}:|\\,./<>?~`"
-    if up:
-        chars += string.ascii_uppercase
-
-    for i in range(length):
-        password += secrets.choice(chars)
-
-    return password
-
-def usergen(): # основной модуль
-    while True:
-        text = input("Длина пароля (1-100): ")
-        if text.isdigit() and 1 <= int(text) <= 100:
-            length = int(text)
-            print("Ваш пароль:", gen(length))
-            break
-        print("Неопознанное число")
-=======
 SPECIAL = "!@#\"$%^&*()_=-_+{}:|\\<>?,./;'[]`~"
 MIN = 1
 MAX = 100
@@ -58,4 +26,3 @@ def run():
     upper = input("Использовать заглавные буквы? (д/н): ") == 'д'
 
     print("Пароль:", passgen(len, digits, special, upper))
->>>>>>> d8f522ae6e6e6b1fe3a589f6b1032ef946494c76
