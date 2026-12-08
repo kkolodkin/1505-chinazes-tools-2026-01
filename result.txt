@@ -1,0 +1,9 @@
+user@AQW-12-0218 ~/1505-chinazes-tools-2026-01 (feature-9) $ python test.py 
+Название: Canada
+Официальное название: Canada
+Столица: Ottawa
+Регион: Americas
+Население: 41798407
+Площадь, км²: 9984670
+Валюта: Canadian dollar
+Языки: English, French
