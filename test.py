@@ -1,5 +1,2 @@
-import randomadvice
-randomadvice.run()
-import krnol
-
-krnol.play_game()
+import caesar
+caesar.run()
