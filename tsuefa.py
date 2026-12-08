@@ -37,3 +37,4 @@ def run():
                     print("Вы победили!")
                 elif win == 2:
                     print("Вы проиграли...")
+# asdf
