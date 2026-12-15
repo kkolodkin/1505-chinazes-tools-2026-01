@@ -1,3 +1,4 @@
+
 RU = "абвгдеёжзийклмнопрстуфхцчшщъыьэюя"
 EN = "abcdefghijklmnopqrstuvwxyz"
 DIGITS = "0123456789"
@@ -16,10 +17,10 @@ def run():
     orig = input("Введите текст сообщения: ")
     n = int(input("Введите сдвиг: "))
     if com == 'ш':
-        print(encrypt(orig, n))
+          print(encrypt(orig, n))
     elif com == 'д':
-        print(decrypt(orig, n))
+         print(decrypt(orig, n))
     else:
-        print("Неизвестная команда")
+         print("Неизвестная команда")
 
 # в соседнем файле результат выполнения, не понимаю, в чем ошибка

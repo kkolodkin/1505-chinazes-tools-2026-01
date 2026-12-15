@@ -1,6 +1,7 @@
 import requests
 
 def get_random_advice():
+    
     url = "https://api.adviceslip.com/advice"
     try:
         response = requests.get(url, timeout=10)

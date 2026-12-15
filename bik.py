@@ -1,5 +1,5 @@
-import random
 
+import random
 def generate():
     digits = list('0123456789')
     random.shuffle(digits)
@@ -15,7 +15,7 @@ def check(secret, guess):
         if guess[i] == secret[i]:
             b += 1
         elif guess [i] in secret:
-            k += 1
+                k += 1
     return b, k
 
 
